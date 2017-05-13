@@ -1,0 +1,3 @@
+1. How to calculate minimum numbers of attempts while [dropping two eggs](https://github.com/pardeepdgr/bite-of-programming/blob/master/DynamicPrograming/EggDroping.java) from a building?
+2. How to find [first non-repeated character](https://github.com/pardeepdgr/bite-of-programming/blob/master/DynamicPrograming/FirstNonRepeatedChar.java) in a String?
+3. How to find [min. numbers of jumps](https://github.com/pardeepdgr/bite-of-programming/blob/master/DynamicPrograming/MinJumpsToReachEnd.java) to reach the end of an array?
