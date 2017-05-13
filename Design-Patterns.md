@@ -1,5 +1,3 @@
-# Design Patterns
-
 ## Behavioral
 
 1. Unbreakable [Chain of Responsibility](https://github.com/pardeepdgr/bite-of-programming/tree/master/DesignPatterns/behavioral/chainofresponsibility)
