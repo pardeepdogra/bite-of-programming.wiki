@@ -1,4 +1,3 @@
-# Multithreading
 1. Thread Communication
     * By using [Interrupt](https://github.com/pardeepdgr/bite-of-programming/blob/master/Multithreading/thread_communication/ThreadInterruption.java) signal
     * By using [PipedIOStream](https://github.com/pardeepdgr/bite-of-programming/blob/master/Multithreading/thread_communication/ByUsingPipedIOStream.java)
