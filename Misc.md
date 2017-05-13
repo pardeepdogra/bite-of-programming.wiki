@@ -4,7 +4,7 @@
 4. How to create [Custom Annotations](https://github.com/pardeepdgr/bite-of-programming/tree/master/Conceptualization/CustomAnnotation)?
 5. [Java Reflection](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/JavaReflection/ReflectionHandler.java)
 6. [JUnit](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/JUnit/TestSubject.java)
-7. How to [[sort a map by values](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/MapSortByValue.java)?
+7. How to [sort a map by values](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/MapSortByValue.java)?
 8. How to create [Immutable List](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/UnmodifiableList.java)?
 9. What is the [Execution Order for static block, instance and constructor](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/Order/BlocksExecutionOrder.java)?
 10. What is the [Execution Order for static blocks and static variables](https://github.com/pardeepdgr/bite-of-programming/blob/master/Conceptualization/Order/ExecutionOrder.java)?
