@@ -4,6 +4,7 @@
     * How to [reverse](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/linkedlist/LinkedList.java#L107) a LinkedList or [reverse nodes in a group](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/linkedlist/LinkedList.java#L121)?
 
 3. [Stack](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/stack/Stack.java)
+    * How to [sort a stack](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/stack/Stack.java#L44) using another stack?
 4. [Queue](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/queue/Queue.java)
 5. [Binary Heap](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/binaryheap/BinaryHeap.java)
 6. [Binary Tree](https://github.com/pardeepdgr/bite-of-programming/blob/master/DataStructure/tree/binary/BinaryTree.java)
